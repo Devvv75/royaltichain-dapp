@@ -1,0 +1,22 @@
+{
+  "name": "royaltichain-dapp",
+  "version": "1.0.0",
+  "description": "Distribusi Royalti Musik Berbasis Blockchain Konsorsium PoA - Boy Deviano",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5",
+    "merkletreejs": "^0.4.0",
+    "keccak256": "^1.0.6"
+  }
+}

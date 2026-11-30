@@ -1,0 +1,24 @@
+# File rahasia & environment (Private Key, API Key, RPC)
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# File kompilasi & cache Hardhat / Solidity
+artifacts/
+cache/
+typechain-types/
+coverage/
+coverage.json
+
+# Build frontend (React / Vite)
+dist/
+build/
+
+# Log & sistem operasi
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
